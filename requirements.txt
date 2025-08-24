@@ -1,0 +1,10 @@
+SpeechRecognition
+PyAudio
+pyttsx3
+wikipedia
+wolframalpha
+python-dotenv
+spacy
+scikit-learn
+pyjokes
+requests
